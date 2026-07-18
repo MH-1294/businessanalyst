@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support the University of Regina Alumni Fund</title>
+    <style>
+        /* Responsive styles for email clients that support media queries */
+        @media screen and (max-width: 600px) {
+            .container {
+                width: 100% !important;
+                padding: 10px !important;
+            }
+            .content {
+                padding: 15px !important;
+            }
+            .header-image {
+                height: auto !important;
+                max-width: 100% !important;
+            }
+            .button {
+                display: block !important;
+                width: 100% !important;
+                box-sizing: border-box !important;
+            }
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f4f4; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased;">
+    <center style="width: 100%; background-color: #f4f4f4;">
+        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f4f4f4; margin: 0 auto; max-width: 600px;" class="container">
+            <tr>
+                <td align="center" style="padding: 20px 0;">
+                    <!-- Preheader text (hidden in email body, visible in inbox preview) -->
+                    <div style="display: none; max-height: 0px; overflow: hidden;">
+                        Your support shapes the future of U of R students. Make your gift today.
+                    </div>
+                    
+                    <!-- Main Email Container -->
+                    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                        
+                        <!-- Header / Hero Section -->
+                        <tr>
+                            <td align="center" style="background-color: #00563F; padding: 30px 20px;">
+                                <!-- Replace with actual UofR Logo in real campaign -->
+                                <h1 style="color: #FDBA12; margin: 0; font-size: 24px; font-weight: bold; letter-spacing: 1px;">UNIVERSITY OF REGINA</h1>
+                                <p style="color: #ffffff; margin: 10px 0 0 0; font-size: 16px; font-style: italic;">Empowering the Next Generation</p>
+                            </td>
+                        </tr>
+
+                        <!-- Body Content Section -->
+                        <tr>
+                            <td class="content" style="padding: 40px 30px; color: #333333; line-height: 1.6;">
+                                <h2 style="color: #00563F; margin-top: 0; font-size: 22px;">Dear {{First_Name}},</h2>
+                                <p style="font-size: 16px; margin-bottom: 20px;">
+                                    As a valued member of the University of Regina alumni community, you understand the transformative power of education. Today, we are asking for your help to ensure that current and future students have the same opportunities to succeed.
+                                </p>
+                                <p style="font-size: 16px; margin-bottom: 30px;">
+                                    Your contribution to the <strong>Annual Alumni Fund</strong> directly supports student scholarships, cutting-edge research, and state-of-the-art campus facilities. Every gift, no matter the size, makes a profound difference.
+                                </p>
+                                
+                                <!-- Call to Action Button -->
+                                <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tr>
+                                        <td align="center">
+                                            <a href="https://giving.uregina.ca/" target="_blank" class="button" style="background-color: #FDBA12; color: #00563F; padding: 15px 30px; text-decoration: none; font-size: 18px; font-weight: bold; border-radius: 5px; display: inline-block; text-align: center;">Give Now</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                                
+                                <p style="font-size: 16px; margin-top: 30px; margin-bottom: 10px;">
+                                    Thank you for your continued dedication to our community.
+                                </p>
+                                <p style="font-size: 16px; font-weight: bold; margin: 0;">
+                                    Warm regards,<br>
+                                    <span style="color: #00563F;">University Advancement Team</span>
+                                </p>
+                            </td>
+                        </tr>
+
+                        <!-- Footer Section -->
+                        <tr>
+                            <td style="background-color: #eaeaea; padding: 20px 30px; text-align: center; color: #666666; font-size: 12px; line-height: 1.5;">
+                                <p style="margin: 0 0 10px 0;">
+                                    <strong>University of Regina</strong><br>
+                                    3737 Wascana Parkway<br>
+                                    Regina, SK S4S 0A2
+                                </p>
+                                <p style="margin: 0;">
+                                    You are receiving this email because you are a graduate of the University of Regina.<br>
+                                    <a href="{{Unsubscribe_Link}}" style="color: #00563F; text-decoration: underline;">Update your email preferences or unsubscribe</a>.
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                    
+                    <!-- Spacer below email -->
+                    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <tr><td height="40" style="font-size: 40px; line-height: 40px;">&nbsp;</td></tr>
+                    </table>
+                    
+                </td>
+            </tr>
+        </table>
+    </center>
+</body>
+</html>

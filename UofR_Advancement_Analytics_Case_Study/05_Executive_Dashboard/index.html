@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Advancement | Fundraising Dashboard</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-university"></i> UofR Alumni</h2>
+            </div>
+            <ul class="sidebar-nav">
+                <li class="nav-item active" id="nav-dashboard"><a href="#" onclick="switchView('dashboard')"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+                <li class="nav-item" id="nav-reports"><a href="#" onclick="switchView('reports')"><i class="fas fa-file-invoice-dollar"></i> Reports & Data</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="topbar">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search alumni or campaigns...">
+                </div>
+                <div class="user-profile">
+                    <span class="user-name">Business Analyst</span>
+                    <div class="avatar"><i class="fas fa-user"></i></div>
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                
+                <!-- View: Dashboard -->
+                <div id="view-dashboard" class="view-section" style="display: block;">
+                    <div class="page-header">
+                    <h1>Fundraising Performance Overview</h1>
+                    <div class="filters">
+                        <select id="facultyFilter">
+                            <option value="all">All Faculties</option>
+                            <!-- Options populated by JS -->
+                        </select>
+                        <button class="btn-export" onclick="alert('Export functionality would go here!')"><i class="fas fa-download"></i> Export Data</button>
+                    </div>
+                </div>
+
+                <!-- KPI Cards -->
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <div class="kpi-icon total-raised"><i class="fas fa-dollar-sign"></i></div>
+                        <div class="kpi-details">
+                            <h3>Total Raised</h3>
+                            <p id="kpiTotalRaised">$0.00</p>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon donors"><i class="fas fa-users"></i></div>
+                        <div class="kpi-details">
+                            <h3>Total Donors</h3>
+                            <p id="kpiTotalDonors">0</p>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon avg-gift"><i class="fas fa-gift"></i></div>
+                        <div class="kpi-details">
+                            <h3>Average Gift</h3>
+                            <p id="kpiAvgGift">$0.00</p>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon participation"><i class="fas fa-chart-pie"></i></div>
+                        <div class="kpi-details">
+                            <h3>Alumni Reached</h3>
+                            <p id="kpiTotalAlumni">0</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Area -->
+                <div class="charts-grid">
+                    <!-- Chart 1: Revenue by Campaign -->
+                    <div class="chart-card col-span-2">
+                        <div class="chart-header">
+                            <h3>Revenue by Campaign</h3>
+                        </div>
+                        <div class="chart-body">
+                            <canvas id="campaignChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Chart 2: Alumni by Faculty -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Alumni Distribution</h3>
+                        </div>
+                        <div class="chart-body">
+                            <canvas id="facultyChart"></canvas>
+                        </div>
+                    </div>
+                    
+                    <!-- Chart 3: Donations Over Time -->
+                    <div class="chart-card col-span-3">
+                        <div class="chart-header">
+                            <h3>Donation Volume Over Time (Last 5 Years)</h3>
+                        </div>
+                        <div class="chart-body" style="height: 300px;">
+                            <canvas id="trendChart"></canvas>
+                        </div>
+                    </div>
+                </div> <!-- End View: Dashboard -->
+
+                <!-- View: Reports & Data (Documentation) -->
+                <div id="view-reports" class="view-section" style="display: none;">
+                    <div class="page-header">
+                        <h1>Project Documentation & Data</h1>
+                    </div>
+
+                    <div class="docs-container">
+                        <div class="docs-card">
+                            <h2><i class="fas fa-database"></i> Datasets</h2>
+                            <p>To comply with data privacy regulations, the data used in this dashboard is synthetic. It was generated to simulate a real-world higher education CRM environment.</p>
+                            <div class="download-links">
+                                <a href="alumni.csv" download class="btn-primary"><i class="fas fa-download"></i> Download alumni.csv</a>
+                                <a href="donations.csv" download class="btn-primary"><i class="fas fa-download"></i> Download donations.csv</a>
+                            </div>
+                        </div>
+
+                        <div class="docs-card">
+                            <h2><i class="fas fa-cogs"></i> How This Was Built</h2>
+                            <ol class="steps-list">
+                                <li>
+                                    <strong>Data Generation:</strong> A Python script was used to generate 500 mock alumni records and 1,000+ donation records, ensuring realistic relational data structures.
+                                </li>
+                                <li>
+                                    <strong>Frontend Architecture:</strong> The dashboard UI was built using HTML5 and CSS3, leveraging CSS Grid and Flexbox for a responsive, administrative layout.
+                                </li>
+                                <li>
+                                    <strong>Data Processing:</strong> The `PapaParse` JavaScript library is utilized to fetch and parse the raw CSV files directly within the browser, eliminating the need for a complex backend server.
+                                </li>
+                                <li>
+                                    <strong>Visualization:</strong> The `Chart.js` library takes the parsed data arrays and renders the interactive Bar, Doughnut, and Line charts. The filtering logic uses vanilla JavaScript array methods (`filter`, `reduce`) to dynamically update the KPIs and charts based on user selection.
+                                </li>
+                            </ol>
+                        </div>
+
+                        <div class="docs-card ai-disclosure">
+                            <h2><i class="fas fa-robot"></i> AI Disclosure</h2>
+                            <p><strong>Transparency in Workflow:</strong> As a modern Business Solutions Analyst, I actively leverage Artificial Intelligence to optimize my workflow and increase competency. AI (specifically LLMs) was used as an advanced pair-programmer during the development of this project. It assisted in rapid prototyping of the Chart.js rendering logic and generating the synthetic Python dataset, allowing me to focus on business logic, UI/UX strategy, and data segmentation.</p>
+                        </div>
+                    </div>
+                </div> <!-- End View: Reports -->
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <!-- PapaParse for parsing CSV -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <!-- Chart.js for visualizations -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Our Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
