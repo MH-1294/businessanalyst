@@ -1,0 +1,101 @@
+Student_ID,Full_Name_Legacy,Contact_Number,Email_Address,Course_Program
+STU-2026001,linda garcia,N/A,student1@example.com,English
+STU-2026002,James garcia,+880 1831143314,,BBA
+STU-2026003,mary Jones,N/A,student3@example.com,LLB
+STU-2026004,mary Smith,,student4@example.com,Pharmacy
+STU-2026005,mary Smith,+880 1833915899,student5@example.com,Pharmacy
+STU-2026006,William Brown,+880 1882045838,student6@example.com,bsc cse
+STU-2026007,robert Brown,,student7@example.com,BSc CSE
+STU-2026008, JOHN  Martinez,1999374116,student8@example.com,BBA
+STU-2026009, JOHN  Jones,01711624049,student9@example.com,BSc CSE
+STU-2026010, JOHN  garcia,+880 1882405383,,Pharmacy
+STU-2026011,linda garcia,1977028266,student11@example.com,Pharmacy
+STU-2026012,James  Williams,N/A,student12@example.com,LLB
+STU-2026013,William Jones,N/A,student13@example.com,Pharmacy
+STU-2026014,Elizabeth Jones,N/A,,BBA
+STU-2026015,Patricia Davis,1956788572,student15@example.com,english
+STU-2026016,Michael Jones,N/A,student16@example.com,BSc CSE
+STU-2026017,Patricia Martinez,1999409803,student17@example.com,BSc CSE
+STU-2026018,James Smith,+880 1872030949,student18@example.com,BSc CSE
+STU-2026019,Patricia johnson,,student19@example.com,English
+STU-2026020, JOHN  johnson,1995303889,,BSc CSE
+STU-2026021, JOHN  garcia,1983200641,student21@example.com,pharmacy
+STU-2026022,Patricia Jones,,student22@example.com,BSc CSE
+STU-2026023,Patricia  Williams,1936036289,,Pharmacy
+STU-2026024,mary Smith,+880 1856442820,student24@example.com,English
+STU-2026025,Jennifer johnson,01753589558,student25@example.com,bba
+STU-2026026,Patricia garcia,N/A,student26@example.com,LLB
+STU-2026027,William Rodriguez,N/A,student27@example.com,bsc cse
+STU-2026028,linda Miller,N/A,student28@example.com,BBA
+STU-2026029,Elizabeth johnson,+880 1850507756,,English
+STU-2026030,Michael garcia,1915717562,student30@example.com,BBA
+STU-2026031,robert garcia,,student31@example.com,LLB
+STU-2026032,William Smith,,student32@example.com,English
+STU-2026033,James Rodriguez,N/A,student33@example.com,English
+STU-2026034,Jennifer Davis,,student34@example.com,BBA
+STU-2026035,James Brown,+880 1868007702,student35@example.com,English
+STU-2026036,Jennifer johnson,+880 1819383168,student36@example.com,BSc CSE
+STU-2026037,William johnson,+880 1865377401,student37@example.com,Pharmacy
+STU-2026038, JOHN  Smith,N/A,student38@example.com,English
+STU-2026039,mary Brown,1949917650,student39@example.com,llb
+STU-2026040,robert Rodriguez,1913188904,student40@example.com,english
+STU-2026041,mary Davis,,student41@example.com,BSc CSE
+STU-2026042,William Brown,1953378782,student42@example.com,BSc CSE
+STU-2026043,William Brown,N/A,student43@example.com,BBA
+STU-2026044,robert Rodriguez,N/A,student44@example.com,BBA
+STU-2026045,Michael Smith,+880 1888355016,student45@example.com,bba
+STU-2026046,linda Davis,1967276286,student46@example.com,English
+STU-2026047,James Martinez,N/A,,Pharmacy
+STU-2026048,William Rodriguez,1968501267,student48@example.com,bsc cse
+STU-2026049,linda  Williams,N/A,student49@example.com,LLB
+STU-2026050,James Miller,+880 1811276567,student50@example.com,BSc CSE
+STU-2026051,James Miller,01753518554,student51@example.com,English
+STU-2026052,Michael Jones,N/A,student52@example.com,BSc CSE
+STU-2026053,linda garcia,N/A,,BBA
+STU-2026054,robert Rodriguez,01795829205,student54@example.com,BSc CSE
+STU-2026055,Michael Brown,1966740448,student55@example.com,BBA
+STU-2026056,James johnson,,student56@example.com,BBA
+STU-2026057,Michael Jones,1929410664,student57@example.com,BSc CSE
+STU-2026058,William Miller,+880 1891257979,student58@example.com,english
+STU-2026059,robert Rodriguez,,student59@example.com,BSc CSE
+STU-2026060,linda Davis,1927515612,student60@example.com,BSc CSE
+STU-2026061,mary Miller,01760313576,student61@example.com,BSc CSE
+STU-2026062, JOHN  Jones,,student62@example.com,bba
+STU-2026063,Elizabeth Martinez,,student63@example.com,BSc CSE
+STU-2026064,Jennifer garcia,N/A,,English
+STU-2026065,Michael johnson,1967855897,student65@example.com,BBA
+STU-2026066,Elizabeth Miller,01797324850,student66@example.com,English
+STU-2026067,James Jones,1912122647,student67@example.com,LLB
+STU-2026068,Michael Miller,,student68@example.com,Pharmacy
+STU-2026069, JOHN  Rodriguez,N/A,student69@example.com,llb
+STU-2026070,linda Brown,N/A,student70@example.com,LLB
+STU-2026071,linda Brown,,student71@example.com,BBA
+STU-2026072, JOHN  johnson,+880 1895562732,student72@example.com,LLB
+STU-2026073,William Miller,N/A,student73@example.com,bsc cse
+STU-2026074,Elizabeth Brown,,student74@example.com,Pharmacy
+STU-2026075,James Davis,,student75@example.com,BSc CSE
+STU-2026076,mary Jones,1912751157,student76@example.com,English
+STU-2026077,Jennifer Miller,,student77@example.com,Pharmacy
+STU-2026078,robert Martinez,N/A,student78@example.com,LLB
+STU-2026079,mary Brown,01741482483,student79@example.com,LLB
+STU-2026080,Michael Davis,+880 1849726397,,BSc CSE
+STU-2026081,Elizabeth  Williams,+880 1874717215,student81@example.com,BBA
+STU-2026082,Jennifer Jones,,student82@example.com,BBA
+STU-2026083,Elizabeth Davis,01727820587,,English
+STU-2026084,William Jones,+880 1859399540,student84@example.com,LLB
+STU-2026085,William Martinez,01743978486,student85@example.com,English
+STU-2026086,Michael Davis,+880 1812454002,student86@example.com,Pharmacy
+STU-2026087, JOHN   Williams,,student87@example.com,English
+STU-2026088,mary Miller,+880 1894058836,student88@example.com,Pharmacy
+STU-2026089,Jennifer  Williams,+880 1822518008,student89@example.com,Pharmacy
+STU-2026090,mary Rodriguez,+880 1893311881,student90@example.com,English
+STU-2026091,James Martinez,,,bsc cse
+STU-2026092,robert Jones,N/A,student92@example.com,LLB
+STU-2026093,James garcia,1923076381,student93@example.com,BSc CSE
+STU-2026094, JOHN  garcia,1941422481,,BSc CSE
+STU-2026095,Patricia Brown,N/A,student95@example.com,Pharmacy
+STU-2026096,Patricia johnson,,student96@example.com,BBA
+STU-2026097,William Rodriguez,,,llb
+STU-2026098, JOHN  johnson,01731959932,student98@example.com,Pharmacy
+STU-2026099,William Jones,1950423924,student99@example.com,pharmacy
+STU-2026100,Jennifer Miller,1994368242,student100@example.com,llb

@@ -1,0 +1,101 @@
+id,name,phone,email,x_department_id,is_student
+STU-2026001,Linda Garcia,,student1@example.com,ENGLISH,True
+STU-2026002,James Garcia,+8801831143314,missing_email@placeholder.com,BBA,True
+STU-2026003,Mary Jones,,student3@example.com,LLB,True
+STU-2026004,Mary Smith,,student4@example.com,PHARMACY,True
+STU-2026005,Mary Smith,+8801833915899,student5@example.com,PHARMACY,True
+STU-2026006,William Brown,+8801882045838,student6@example.com,BSc CSE,True
+STU-2026007,Robert Brown,,student7@example.com,BSc CSE,True
+STU-2026008,John Martinez,+8801999374116,student8@example.com,BBA,True
+STU-2026009,John Jones,+8801711624049,student9@example.com,BSc CSE,True
+STU-2026010,John Garcia,+8801882405383,missing_email@placeholder.com,PHARMACY,True
+STU-2026011,Linda Garcia,+8801977028266,student11@example.com,PHARMACY,True
+STU-2026012,James Williams,,student12@example.com,LLB,True
+STU-2026013,William Jones,,student13@example.com,PHARMACY,True
+STU-2026014,Elizabeth Jones,,missing_email@placeholder.com,BBA,True
+STU-2026015,Patricia Davis,+8801956788572,student15@example.com,ENGLISH,True
+STU-2026016,Michael Jones,,student16@example.com,BSc CSE,True
+STU-2026017,Patricia Martinez,+8801999409803,student17@example.com,BSc CSE,True
+STU-2026018,James Smith,+8801872030949,student18@example.com,BSc CSE,True
+STU-2026019,Patricia Johnson,,student19@example.com,ENGLISH,True
+STU-2026020,John Johnson,+8801995303889,missing_email@placeholder.com,BSc CSE,True
+STU-2026021,John Garcia,+8801983200641,student21@example.com,PHARMACY,True
+STU-2026022,Patricia Jones,,student22@example.com,BSc CSE,True
+STU-2026023,Patricia Williams,+8801936036289,missing_email@placeholder.com,PHARMACY,True
+STU-2026024,Mary Smith,+8801856442820,student24@example.com,ENGLISH,True
+STU-2026025,Jennifer Johnson,+8801753589558,student25@example.com,BBA,True
+STU-2026026,Patricia Garcia,,student26@example.com,LLB,True
+STU-2026027,William Rodriguez,,student27@example.com,BSc CSE,True
+STU-2026028,Linda Miller,,student28@example.com,BBA,True
+STU-2026029,Elizabeth Johnson,+8801850507756,missing_email@placeholder.com,ENGLISH,True
+STU-2026030,Michael Garcia,+8801915717562,student30@example.com,BBA,True
+STU-2026031,Robert Garcia,,student31@example.com,LLB,True
+STU-2026032,William Smith,,student32@example.com,ENGLISH,True
+STU-2026033,James Rodriguez,,student33@example.com,ENGLISH,True
+STU-2026034,Jennifer Davis,,student34@example.com,BBA,True
+STU-2026035,James Brown,+8801868007702,student35@example.com,ENGLISH,True
+STU-2026036,Jennifer Johnson,+8801819383168,student36@example.com,BSc CSE,True
+STU-2026037,William Johnson,+8801865377401,student37@example.com,PHARMACY,True
+STU-2026038,John Smith,,student38@example.com,ENGLISH,True
+STU-2026039,Mary Brown,+8801949917650,student39@example.com,LLB,True
+STU-2026040,Robert Rodriguez,+8801913188904,student40@example.com,ENGLISH,True
+STU-2026041,Mary Davis,,student41@example.com,BSc CSE,True
+STU-2026042,William Brown,+8801953378782,student42@example.com,BSc CSE,True
+STU-2026043,William Brown,,student43@example.com,BBA,True
+STU-2026044,Robert Rodriguez,,student44@example.com,BBA,True
+STU-2026045,Michael Smith,+8801888355016,student45@example.com,BBA,True
+STU-2026046,Linda Davis,+8801967276286,student46@example.com,ENGLISH,True
+STU-2026047,James Martinez,,missing_email@placeholder.com,PHARMACY,True
+STU-2026048,William Rodriguez,+8801968501267,student48@example.com,BSc CSE,True
+STU-2026049,Linda Williams,,student49@example.com,LLB,True
+STU-2026050,James Miller,+8801811276567,student50@example.com,BSc CSE,True
+STU-2026051,James Miller,+8801753518554,student51@example.com,ENGLISH,True
+STU-2026052,Michael Jones,,student52@example.com,BSc CSE,True
+STU-2026053,Linda Garcia,,missing_email@placeholder.com,BBA,True
+STU-2026054,Robert Rodriguez,+8801795829205,student54@example.com,BSc CSE,True
+STU-2026055,Michael Brown,+8801966740448,student55@example.com,BBA,True
+STU-2026056,James Johnson,,student56@example.com,BBA,True
+STU-2026057,Michael Jones,+8801929410664,student57@example.com,BSc CSE,True
+STU-2026058,William Miller,+8801891257979,student58@example.com,ENGLISH,True
+STU-2026059,Robert Rodriguez,,student59@example.com,BSc CSE,True
+STU-2026060,Linda Davis,+8801927515612,student60@example.com,BSc CSE,True
+STU-2026061,Mary Miller,+8801760313576,student61@example.com,BSc CSE,True
+STU-2026062,John Jones,,student62@example.com,BBA,True
+STU-2026063,Elizabeth Martinez,,student63@example.com,BSc CSE,True
+STU-2026064,Jennifer Garcia,,missing_email@placeholder.com,ENGLISH,True
+STU-2026065,Michael Johnson,+8801967855897,student65@example.com,BBA,True
+STU-2026066,Elizabeth Miller,+8801797324850,student66@example.com,ENGLISH,True
+STU-2026067,James Jones,+8801912122647,student67@example.com,LLB,True
+STU-2026068,Michael Miller,,student68@example.com,PHARMACY,True
+STU-2026069,John Rodriguez,,student69@example.com,LLB,True
+STU-2026070,Linda Brown,,student70@example.com,LLB,True
+STU-2026071,Linda Brown,,student71@example.com,BBA,True
+STU-2026072,John Johnson,+8801895562732,student72@example.com,LLB,True
+STU-2026073,William Miller,,student73@example.com,BSc CSE,True
+STU-2026074,Elizabeth Brown,,student74@example.com,PHARMACY,True
+STU-2026075,James Davis,,student75@example.com,BSc CSE,True
+STU-2026076,Mary Jones,+8801912751157,student76@example.com,ENGLISH,True
+STU-2026077,Jennifer Miller,,student77@example.com,PHARMACY,True
+STU-2026078,Robert Martinez,,student78@example.com,LLB,True
+STU-2026079,Mary Brown,+8801741482483,student79@example.com,LLB,True
+STU-2026080,Michael Davis,+8801849726397,missing_email@placeholder.com,BSc CSE,True
+STU-2026081,Elizabeth Williams,+8801874717215,student81@example.com,BBA,True
+STU-2026082,Jennifer Jones,,student82@example.com,BBA,True
+STU-2026083,Elizabeth Davis,+8801727820587,missing_email@placeholder.com,ENGLISH,True
+STU-2026084,William Jones,+8801859399540,student84@example.com,LLB,True
+STU-2026085,William Martinez,+8801743978486,student85@example.com,ENGLISH,True
+STU-2026086,Michael Davis,+8801812454002,student86@example.com,PHARMACY,True
+STU-2026087,John Williams,,student87@example.com,ENGLISH,True
+STU-2026088,Mary Miller,+8801894058836,student88@example.com,PHARMACY,True
+STU-2026089,Jennifer Williams,+8801822518008,student89@example.com,PHARMACY,True
+STU-2026090,Mary Rodriguez,+8801893311881,student90@example.com,ENGLISH,True
+STU-2026091,James Martinez,,missing_email@placeholder.com,BSc CSE,True
+STU-2026092,Robert Jones,,student92@example.com,LLB,True
+STU-2026093,James Garcia,+8801923076381,student93@example.com,BSc CSE,True
+STU-2026094,John Garcia,+8801941422481,missing_email@placeholder.com,BSc CSE,True
+STU-2026095,Patricia Brown,,student95@example.com,PHARMACY,True
+STU-2026096,Patricia Johnson,,student96@example.com,BBA,True
+STU-2026097,William Rodriguez,,missing_email@placeholder.com,LLB,True
+STU-2026098,John Johnson,+8801731959932,student98@example.com,PHARMACY,True
+STU-2026099,William Jones,+8801950423924,student99@example.com,PHARMACY,True
+STU-2026100,Jennifer Miller,+8801994368242,student100@example.com,LLB,True

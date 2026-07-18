@@ -1,0 +1,201 @@
+Student_ID,Course_Name,Last_Login_Date,Course_Progress_Percent,Forum_Posts_Count
+DIU-1001,Database Systems,2026-07-08,78,3
+DIU-1002,Business Analytics 101,2026-07-16,79,11
+DIU-1003,Business Analytics 101,2026-07-15,42,7
+DIU-1004,Introduction to Programming,2026-07-17,76,3
+DIU-1005,Database Systems,2026-06-03,28,3
+DIU-1006,Digital Marketing Strategy,2026-06-18,2,5
+DIU-1007,Introduction to Programming,2026-07-12,55,12
+DIU-1008,Business Analytics 101,2026-07-18,93,9
+DIU-1009,Database Systems,2026-06-04,37,4
+DIU-1010,Database Systems,2026-07-04,57,18
+DIU-1011,Database Systems,2026-06-15,27,1
+DIU-1012,Introduction to Programming,2026-05-26,39,3
+DIU-1013,Business Analytics 101,2026-07-05,35,3
+DIU-1014,Introduction to Programming,2026-07-11,66,25
+DIU-1015,Digital Marketing Strategy,2026-07-18,60,21
+DIU-1016,Business Analytics 101,2026-07-10,91,20
+DIU-1017,Database Systems,2026-07-12,50,21
+DIU-1018,Business Analytics 101,2026-07-10,73,3
+DIU-1019,Business Analytics 101,2026-07-06,97,12
+DIU-1020,Database Systems,2026-06-17,26,2
+DIU-1021,Digital Marketing Strategy,2026-07-09,34,13
+DIU-1022,Digital Marketing Strategy,2026-07-04,37,12
+DIU-1023,Business Analytics 101,2026-07-13,38,21
+DIU-1024,Business Analytics 101,2026-07-05,74,11
+DIU-1025,Business Analytics 101,2026-07-07,55,13
+DIU-1026,Digital Marketing Strategy,2026-07-04,82,16
+DIU-1027,Digital Marketing Strategy,2026-07-16,90,8
+DIU-1028,Business Analytics 101,2026-07-13,96,5
+DIU-1029,Introduction to Programming,2026-06-23,27,3
+DIU-1030,Digital Marketing Strategy,2026-07-06,59,17
+DIU-1031,Business Analytics 101,2026-07-14,58,2
+DIU-1032,Business Analytics 101,2026-07-17,34,16
+DIU-1033,Introduction to Programming,2026-07-05,72,8
+DIU-1034,Introduction to Programming,2026-05-25,10,1
+DIU-1035,Digital Marketing Strategy,2026-07-05,63,17
+DIU-1036,Database Systems,2026-07-12,72,19
+DIU-1037,Business Analytics 101,2026-07-18,95,14
+DIU-1038,Introduction to Programming,2026-07-18,40,17
+DIU-1039,Business Analytics 101,2026-07-08,91,14
+DIU-1040,Introduction to Programming,2026-07-10,48,25
+DIU-1041,Database Systems,2026-05-25,40,0
+DIU-1042,Database Systems,2026-07-06,61,4
+DIU-1043,Database Systems,2026-06-12,0,2
+DIU-1044,Introduction to Programming,2026-07-04,95,25
+DIU-1045,Business Analytics 101,2026-07-10,58,5
+DIU-1046,Database Systems,2026-07-15,89,25
+DIU-1047,Digital Marketing Strategy,2026-07-15,86,5
+DIU-1048,Introduction to Programming,2026-07-12,68,15
+DIU-1049,Introduction to Programming,2026-07-06,75,9
+DIU-1050,Business Analytics 101,2026-07-06,40,10
+DIU-1051,Digital Marketing Strategy,2026-07-12,77,3
+DIU-1052,Introduction to Programming,2026-07-04,55,25
+DIU-1053,Business Analytics 101,2026-07-18,84,9
+DIU-1054,Business Analytics 101,2026-07-17,52,17
+DIU-1055,Business Analytics 101,2026-07-04,59,16
+DIU-1056,Introduction to Programming,2026-07-04,79,21
+DIU-1057,Business Analytics 101,2026-07-04,58,20
+DIU-1058,Introduction to Programming,2026-07-10,88,4
+DIU-1059,Introduction to Programming,2026-07-16,46,7
+DIU-1060,Database Systems,2026-07-15,33,25
+DIU-1061,Digital Marketing Strategy,2026-07-13,61,7
+DIU-1062,Digital Marketing Strategy,2026-07-10,81,14
+DIU-1063,Business Analytics 101,2026-07-14,73,25
+DIU-1064,Digital Marketing Strategy,2026-07-14,54,16
+DIU-1065,Digital Marketing Strategy,2026-05-20,35,3
+DIU-1066,Digital Marketing Strategy,2026-07-06,51,21
+DIU-1067,Digital Marketing Strategy,2026-06-24,2,5
+DIU-1068,Business Analytics 101,2026-06-11,11,2
+DIU-1069,Introduction to Programming,2026-07-04,81,4
+DIU-1070,Introduction to Programming,2026-06-16,27,4
+DIU-1071,Introduction to Programming,2026-07-14,53,13
+DIU-1072,Database Systems,2026-07-13,89,24
+DIU-1073,Introduction to Programming,2026-07-13,86,21
+DIU-1074,Introduction to Programming,2026-07-15,71,23
+DIU-1075,Business Analytics 101,2026-07-14,83,5
+DIU-1076,Business Analytics 101,2026-07-15,86,20
+DIU-1077,Digital Marketing Strategy,2026-07-07,95,21
+DIU-1078,Digital Marketing Strategy,2026-07-10,43,25
+DIU-1079,Database Systems,2026-07-05,44,13
+DIU-1080,Database Systems,2026-07-09,80,20
+DIU-1081,Database Systems,2026-07-05,43,21
+DIU-1082,Business Analytics 101,2026-07-12,51,16
+DIU-1083,Introduction to Programming,2026-07-14,31,3
+DIU-1084,Introduction to Programming,2026-07-14,48,11
+DIU-1085,Database Systems,2026-07-09,46,4
+DIU-1086,Introduction to Programming,2026-06-07,7,4
+DIU-1087,Digital Marketing Strategy,2026-07-16,86,9
+DIU-1088,Digital Marketing Strategy,2026-07-04,77,17
+DIU-1089,Introduction to Programming,2026-07-17,80,16
+DIU-1090,Database Systems,2026-07-16,33,19
+DIU-1091,Introduction to Programming,2026-07-18,39,18
+DIU-1092,Introduction to Programming,2026-07-16,98,19
+DIU-1093,Business Analytics 101,2026-06-17,39,0
+DIU-1094,Introduction to Programming,2026-07-07,39,13
+DIU-1095,Introduction to Programming,2026-07-15,64,9
+DIU-1096,Introduction to Programming,2026-07-04,84,20
+DIU-1097,Introduction to Programming,2026-07-04,91,4
+DIU-1098,Database Systems,2026-05-24,9,3
+DIU-1099,Digital Marketing Strategy,2026-07-18,60,6
+DIU-1100,Business Analytics 101,2026-06-18,26,2
+DIU-1101,Introduction to Programming,2026-07-12,49,14
+DIU-1102,Digital Marketing Strategy,2026-07-18,77,4
+DIU-1103,Digital Marketing Strategy,2026-05-20,4,1
+DIU-1104,Business Analytics 101,2026-07-14,35,21
+DIU-1105,Digital Marketing Strategy,2026-07-09,63,11
+DIU-1106,Database Systems,2026-07-09,60,12
+DIU-1107,Digital Marketing Strategy,2026-07-11,30,20
+DIU-1108,Database Systems,2026-07-06,40,19
+DIU-1109,Database Systems,2026-07-05,39,15
+DIU-1110,Digital Marketing Strategy,2026-07-08,65,13
+DIU-1111,Digital Marketing Strategy,2026-07-08,99,14
+DIU-1112,Digital Marketing Strategy,2026-07-11,68,8
+DIU-1113,Business Analytics 101,2026-07-16,61,24
+DIU-1114,Digital Marketing Strategy,2026-07-15,61,6
+DIU-1115,Business Analytics 101,2026-06-14,36,4
+DIU-1116,Database Systems,2026-07-17,96,15
+DIU-1117,Business Analytics 101,2026-07-16,30,9
+DIU-1118,Database Systems,2026-07-10,58,22
+DIU-1119,Database Systems,2026-07-15,48,19
+DIU-1120,Introduction to Programming,2026-07-18,63,14
+DIU-1121,Introduction to Programming,2026-07-06,44,19
+DIU-1122,Database Systems,2026-07-18,36,10
+DIU-1123,Introduction to Programming,2026-07-16,36,10
+DIU-1124,Business Analytics 101,2026-07-14,97,15
+DIU-1125,Business Analytics 101,2026-07-10,51,11
+DIU-1126,Database Systems,2026-07-16,33,24
+DIU-1127,Database Systems,2026-07-04,87,12
+DIU-1128,Business Analytics 101,2026-07-12,80,7
+DIU-1129,Database Systems,2026-07-14,76,24
+DIU-1130,Introduction to Programming,2026-07-06,91,18
+DIU-1131,Introduction to Programming,2026-07-09,35,15
+DIU-1132,Business Analytics 101,2026-07-08,78,11
+DIU-1133,Digital Marketing Strategy,2026-07-04,45,10
+DIU-1134,Introduction to Programming,2026-07-05,88,13
+DIU-1135,Introduction to Programming,2026-07-18,91,24
+DIU-1136,Digital Marketing Strategy,2026-07-15,40,24
+DIU-1137,Digital Marketing Strategy,2026-07-05,78,12
+DIU-1138,Database Systems,2026-07-14,94,12
+DIU-1139,Database Systems,2026-07-18,88,18
+DIU-1140,Database Systems,2026-07-06,44,8
+DIU-1141,Database Systems,2026-06-15,40,4
+DIU-1142,Digital Marketing Strategy,2026-07-05,77,19
+DIU-1143,Database Systems,2026-07-05,54,16
+DIU-1144,Digital Marketing Strategy,2026-07-13,88,11
+DIU-1145,Database Systems,2026-06-12,31,4
+DIU-1146,Introduction to Programming,2026-07-06,30,2
+DIU-1147,Digital Marketing Strategy,2026-07-08,72,20
+DIU-1148,Database Systems,2026-07-13,56,13
+DIU-1149,Business Analytics 101,2026-06-21,25,5
+DIU-1150,Database Systems,2026-07-10,44,20
+DIU-1151,Introduction to Programming,2026-05-23,21,0
+DIU-1152,Digital Marketing Strategy,2026-07-12,63,24
+DIU-1153,Introduction to Programming,2026-07-09,39,19
+DIU-1154,Digital Marketing Strategy,2026-07-10,49,7
+DIU-1155,Business Analytics 101,2026-06-14,9,0
+DIU-1156,Introduction to Programming,2026-07-06,90,24
+DIU-1157,Database Systems,2026-07-08,96,2
+DIU-1158,Introduction to Programming,2026-07-09,91,7
+DIU-1159,Database Systems,2026-07-12,40,20
+DIU-1160,Database Systems,2026-07-07,97,4
+DIU-1161,Database Systems,2026-07-09,90,25
+DIU-1162,Business Analytics 101,2026-05-26,36,4
+DIU-1163,Database Systems,2026-07-18,68,10
+DIU-1164,Introduction to Programming,2026-07-06,51,14
+DIU-1165,Introduction to Programming,2026-07-09,66,16
+DIU-1166,Introduction to Programming,2026-07-13,56,10
+DIU-1167,Database Systems,2026-07-16,91,4
+DIU-1168,Introduction to Programming,2026-06-13,0,5
+DIU-1169,Digital Marketing Strategy,2026-07-05,64,23
+DIU-1170,Business Analytics 101,2026-07-04,33,24
+DIU-1171,Digital Marketing Strategy,2026-07-14,56,22
+DIU-1172,Digital Marketing Strategy,2026-06-11,12,0
+DIU-1173,Database Systems,2026-07-05,38,24
+DIU-1174,Introduction to Programming,2026-05-20,40,2
+DIU-1175,Database Systems,2026-06-03,3,2
+DIU-1176,Introduction to Programming,2026-07-15,72,14
+DIU-1177,Database Systems,2026-07-04,67,13
+DIU-1178,Digital Marketing Strategy,2026-07-06,79,18
+DIU-1179,Database Systems,2026-05-26,6,1
+DIU-1180,Database Systems,2026-06-26,23,0
+DIU-1181,Digital Marketing Strategy,2026-07-08,62,22
+DIU-1182,Business Analytics 101,2026-06-24,36,5
+DIU-1183,Introduction to Programming,2026-07-04,76,8
+DIU-1184,Database Systems,2026-07-12,46,17
+DIU-1185,Business Analytics 101,2026-07-09,47,22
+DIU-1186,Introduction to Programming,2026-06-14,34,4
+DIU-1187,Business Analytics 101,2026-07-18,62,4
+DIU-1188,Introduction to Programming,2026-07-07,90,3
+DIU-1189,Business Analytics 101,2026-07-17,91,12
+DIU-1190,Digital Marketing Strategy,2026-07-17,55,13
+DIU-1191,Introduction to Programming,2026-07-16,41,3
+DIU-1192,Database Systems,2026-06-04,18,4
+DIU-1193,Business Analytics 101,2026-07-04,61,14
+DIU-1194,Business Analytics 101,2026-07-18,33,22
+DIU-1195,Database Systems,2026-07-06,48,22
+DIU-1196,Introduction to Programming,2026-07-07,52,21
+DIU-1197,Database Systems,2026-07-15,100,4
+DIU-1198,Introduction to Programming,2026-07-14,76,8
+DIU-1199,Database Systems,2026-07-12,90,25
+DIU-1200,Introduction to Programming,2026-07-11,46,4
